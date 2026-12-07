@@ -1,6 +1,6 @@
-# athera-client-template
+# athera-client-demo
 
-Template for `athera-client-<client>` repos: client profile, optional dedicated Odoo addons, website and apps (kit mixed layout).
+Demo client used to prove the client platform end to end (Phase 6). Mode: shared (see client profile once added).
 
 ## Stack
 mixed (Odoo 20 addons / website / apps) — list exact versions here (runtime, framework, DB).
